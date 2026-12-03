@@ -38,7 +38,7 @@ This project focuses on customer segmentation using data analysis and machine le
 ## Conclusion
 This project demonstrates the application of Python and machine learning for customer segmentation and business insights.
 
-## Screenshots
+## Project Visualizations
 
 ### 1. Customer Segmentation Using K-Means
 ![Customer Segmentation Using K-Means](Screenshot%202026-12-03%20185404.png)
