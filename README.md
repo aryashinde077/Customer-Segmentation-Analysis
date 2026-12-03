@@ -41,7 +41,7 @@ This project demonstrates the application of Python and machine learning for cus
 ## Screenshots
 
 ### 1. Customer Segmentation Using K-Means
-![Customer Segmentation Using K-Means](PASTE_THIRD_IMAGE_FILENAME_HERE)
+![Customer Segmentation Using K-Means](Screenshot 2026-12-03 185404.png)
 
 ### 2. Number of Customers in Each Segment
 ![Number of Customers in Each Segment](PASTE_FIRST_IMAGE_FILENAME_HERE)
