@@ -47,4 +47,4 @@ This project demonstrates the application of Python and machine learning for cus
 ![Number of Customers in Each Segment](Screenshot 2026-12-03 185422.png)
 
 ### 2. Customer Distribution by Cluster
-![Customer Distribution by Cluster](PASTE_SECOND_IMAGE_FILENAME_HERE)
+![Customer Distribution by Cluster](Screenshot 2026-12-03 185530.png)
